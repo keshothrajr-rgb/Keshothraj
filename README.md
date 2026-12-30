@@ -1,3 +1,9 @@
+
+<p align="center">
+  <img src="github-banner.png" width="100%" alt="GitHub Profile Banner"/>
+</p>
+
+
 # 👋 Hey, I'm Keshothraj!
 
 ### 🚀 Developer | 🎬 Professional Video Editor | 📈 Senior Digital Marketing Executive
