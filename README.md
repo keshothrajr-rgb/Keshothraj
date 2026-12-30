@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./github-banner.png" width="100%" alt="Keshothraj R Creative Banner"/>
+<img src="./banner.png" width="100%" alt="Keshothraj R Creative Banner"/>
 
 # KESHOTHRAJ R
 
